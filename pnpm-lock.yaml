@@ -167,8 +167,8 @@ importers:
   .:
     dependencies:
       '@brainary/poa-sdk':
-        specifier: ^0.2.0-rc
-        version: 0.2.0-rc(typescript@5.9.3)
+        specifier: ^0.3.0-alpha.1
+        version: 0.3.0-alpha.1(typescript@5.9.3)
       ajv:
         specifier: ^8.20.0
         version: 8.20.0
@@ -257,15 +257,15 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@brainary/poa-sdk@0.2.0-rc':
-    resolution: {integrity: sha512-PqjuikUUgr7PIoRPczmwLHPltSoWP1wWwgwlo9cLJ5F7Uw9R5SkF76Z84tyumQvPJxGzJzrGczguCkKMPCpJOQ==}
+  '@brainary/poa-sdk@0.3.0-alpha.1':
+    resolution: {integrity: sha512-bGXRFuXvjIi2/jMGSWFqlia1RORgZwxrBjAIcUxWTi1Dcr226CsSoVsau4pYdm648G6ObWYYf7JlkMJNRQMnHA==}
 
-  '@brainary/wm-sdk@0.2.0-rc':
-    resolution: {integrity: sha512-P8NYTVci4TwnRaUhaSXJizCxL1W6FDzLuRf/+v8VBRD5EDAZzwIYrxIZbjb8KivOBnacKc8mNIqtN/D6rBhQqA==}
+  '@brainary/wm-sdk@0.3.0-alpha.1':
+    resolution: {integrity: sha512-rFae0Up429Wwd2o6VlSfUiPwsxhQmTWUow4gmw+DaJOP6J+uRXcokMln4JNzE40VmfpjAHiGhWzQfbdcxokH4g==}
     hasBin: true
     peerDependencies:
-      tsup: '>=8.0.0'
-      typescript: '>=5.0.0'
+      tsup: '>=8.0.0 <10'
+      typescript: '>=5.0.0 <7'
     peerDependenciesMeta:
       tsup:
         optional: true
@@ -732,14 +732,14 @@ snapshots:
   '@biomejs/cli-win32-x64@2.5.15':
     optional: true
 
-  '@brainary/poa-sdk@0.2.0-rc(typescript@5.9.3)':
+  '@brainary/poa-sdk@0.3.0-alpha.1(typescript@5.9.3)':
     dependencies:
-      '@brainary/wm-sdk': 0.2.0-rc(typescript@5.9.3)
+      '@brainary/wm-sdk': 0.3.0-alpha.1(typescript@5.9.3)
     transitivePeerDependencies:
       - tsup
       - typescript
 
-  '@brainary/wm-sdk@0.2.0-rc(typescript@5.9.3)':
+  '@brainary/wm-sdk@0.3.0-alpha.1(typescript@5.9.3)':
     optionalDependencies:
       typescript: 5.9.3
 
