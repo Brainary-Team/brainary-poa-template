@@ -167,7 +167,7 @@ importers:
   .:
     dependencies:
       '@brainary/poa-sdk':
-        specifier: ^0.3.0-alpha.1
+        specifier: latest
         version: 0.3.0-alpha.1(typescript@5.9.3)
       ajv:
         specifier: ^8.20.0
